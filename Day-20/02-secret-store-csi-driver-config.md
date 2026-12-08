@@ -3,10 +3,10 @@
 ### Configure workload identity
 
 ```
-export SUBSCRIPTION_ID=fe4a1fdb-6a1c-4a6d-a6b0-dbb12f6a00f8
+export SUBSCRIPTION_ID=566d392f-a48c-456b-91ac-3793a87e5606
 export RESOURCE_GROUP=keyvault-demo
 export UAMI=azurekeyvaultsecretsprovider-keyvault-demo-cluster
-export KEYVAULT_NAME=aks-demo-abhi
+export KEYVAULT_NAME=aks-demo-shree
 export CLUSTER_NAME=keyvault-demo-cluster
 
 az account set --subscription $SUBSCRIPTION_ID
